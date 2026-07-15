@@ -136,11 +136,11 @@ TMDb REST API
 ```text
 TMDb-Movie-Analytics/
 │
-├── notebooks/
-│   └── TMDb_Movie_Analysis.ipynb
-│
 ├── data/
 │   └── tmdb_movies.csv
+│
+├── notebooks/
+│   └── TMDb_Movie_Analysis.ipynb
 │
 ├── README.md
 └── requirements.txt
